@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>墨尔本空间能量局 | 24小时云端堪舆</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0A0A0A;
+            color: #F3F4F6;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+        .accent-gold { color: #D4AF37; }
+        .bg-gold { background-color: #D4AF37; }
+        .bg-gold:hover { background-color: #B5952F; }
+        .pulse-dot {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+    </style>
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+
+    <header class="p-5 border-b border-gray-800 sticky top-0 bg-[#0A0A0A] z-50">
+        <div class="max-w-3xl mx-auto flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-widest accent-gold">SPACE ENERGY</h1>
+            <div class="flex items-center text-xs text-red-400 bg-red-900/30 px-3 py-1 rounded-full border border-red-800/50">
+                <span class="h-2 w-2 bg-red-500 rounded-full mr-2 pulse-dot"></span>
+                今日特快名额仅剩 3 席
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow max-w-3xl mx-auto w-full p-6 flex flex-col items-center text-center mt-4">
+        
+        <h2 class="text-3xl md:text-5xl font-bold mb-4 leading-tight">
+            户型难改，<span class="accent-gold">格局可解。</span>
+        </h2>
+        <p class="text-gray-400 mb-8 text-sm md:text-base max-w-md">
+            上传户型图或实景照片。24小时内，获取定制化「空间磁场优化报告」与「低成本破解方案」。
+        </p>
+
+        <div class="grid grid-cols-3 gap-3 w-full mb-10 text-sm">
+            <div class="bg-gray-900 border border-gray-800 p-4 rounded-xl flex flex-col items-center">
+                <span class="text-2xl mb-2">🏠</span>
+                <span class="font-medium text-gray-300">家居避风港</span>
+                <span class="text-xs text-gray-600 mt-1">安神催旺</span>
+            </div>
+            <div class="bg-gray-900 border border-gold/30 p-4 rounded-xl flex flex-col items-center shadow-[0_0_15px_rgba(212,175,55,0.1)] relative">
+                <div class="absolute -top-2 bg-gold text-black text-[10px] font-bold px-2 py-0.5 rounded-full">最火爆</div>
+                <span class="text-2xl mb-2">🏢</span>
+                <span class="font-medium accent-gold">职场开运位</span>
+                <span class="text-xs text-gray-500 mt-1">防小人/升职</span>
+            </div>
+            <div class="bg-gray-900 border border-gray-800 p-4 rounded-xl flex flex-col items-center">
+                <span class="text-2xl mb-2">💰</span>
+                <span class="font-medium text-gray-300">店铺聚财阵</span>
+                <span class="text-xs text-gray-600 mt-1">拨水入零堂</span>
+            </div>
+        </div>
+
+        <div class="w-full bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 text-left">
+            <h3 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2">开始你的空间体检</h3>
+            
+            <form class="space-y-6">
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">1. 上传户型图或 3 张空间实景照片</label>
+                    <div class="w-full border-2 border-dashed border-gray-700 rounded-xl p-8 text-center hover:border-gold transition cursor-pointer bg-gray-800/50">
+                        <span class="text-3xl mb-2 block">📸</span>
+                        <span class="text-gray-400 text-sm">点击选择图片或拖拽至此</span>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-400 mb-2">2. 你最想解决的核心诉求是？</label>
+                    <input type="text" placeholder="例如：大门正对阳台，最近经常破财..." class="w-full bg-gray-800 border border-gray-700 rounded-xl p-4 text-white focus:outline-none focus:border-gold placeholder-gray-600">
+                </div>
+
+                <button type="button" onclick="checkout()" class="w-full bg-gold text-black font-bold text-xl rounded-xl py-4 mt-2 shadow-[0_4px_20px_rgba(212,175,55,0.3)] hover:scale-[1.02] transition-transform">
+                    支付 $39.9 获取破解方案
+                </button>
+                <p class="text-center text-xs text-gray-500 mt-3">⚡️ 承诺 24 小时内极速交付，超时全额退款</p>
+            </form>
+        </div>
+    </main>
+
+    <footer class="p-6 text-center mt-auto bg-[#050505] border-t border-gray-900">
+        <p class="text-[11px] text-gray-600 leading-relaxed max-w-2xl mx-auto">
+            <strong>免责声明 (Disclaimer):</strong> 本平台提供的“空间磁场优化”与“堪舆”服务仅基于传统文化及空间环境美学，仅供娱乐与文化参考。<br>
+            本服务<strong>不构成</strong>任何澳洲持牌的建筑结构、房屋安全、房产交易、法律或财务投资建议。任何涉及房屋承重墙、管道改装及结构变动，请务必咨询您的当地 Council 或具备资质的持牌 Tradie。买卖房产请以持牌中介及律师建议为准。
+        </p>
+        <p class="text-[10px] text-gray-700 mt-4">© 2026 Space Energy Melbourne. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function checkout() {
+            alert("上传成功！\n\n即将跳转至加密支付页面收取 $39.9...\n(实际操作中，这里会接入你的 Stripe 链接)");
+            // window.location.href = "https://buy.stripe.com/你的真实链接";
+        }
+    </script>
+</body>
+</html>
